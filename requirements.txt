@@ -1,0 +1,9 @@
+opencv-python>=4.8
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+pytesseract>=0.3.10     # optional: also install the Tesseract program (see README)
+Pillow>=10.0
+mss>=9.0
+requests>=2.31
+pytest>=7.4
